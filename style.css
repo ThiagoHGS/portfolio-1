@@ -1,0 +1,150 @@
+/* Reset Básico e Configurações Globais */
+:root {
+    --cor-primaria: #2c3e50; /* Azul escuro */
+    --cor-secundaria: #3498db; /* Azul claro */
+    --cor-background: #ecf0f1; /* Cinza claro */
+    --cor-texto: #34495e; /* Cinza escuro */
+    --cor-branco: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    background-color: var(--cor-background);
+    color: var(--cor-texto);
+}
+
+.container {
+    max-width: 960px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+/* Header (Hero Section) */
+.hero {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+    text-align: center;
+    padding: 4rem 1rem;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    font-weight: 300;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--cor-secundaria);
+    margin-bottom: 1.5rem;
+}
+
+/* Seções */
+section {
+    padding: 2rem 0;
+    border-bottom: 1px solid #ddd;
+}
+
+section:last-of-type {
+    border-bottom: none;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: var(--cor-primaria);
+}
+
+/* Projetos */
+
+
+.card-projeto {
+    background: var(--cor-branco);
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+
+.card-projeto h3 {
+    color: var(--cor-secundaria);
+    margin-bottom: 0.5rem;
+}
+
+.card-projeto p {
+    margin-bottom: 1rem;
+}
+
+.card-projeto strong {
+    color: var(--cor-primaria);
+}
+
+/* Botões e Links */
+.btn {
+    display: inline-block;
+    background-color: var(--cor-secundaria);
+    color: var(--cor-branco);
+    padding: 0.75rem 1.5rem;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+    text-align: center;
+}
+
+.btn:hover {
+    background-color: #2980b9; /* Um tom mais escuro de azul */
+}
+
+/* Contato */
+#contato {
+    text-align: center;
+}
+
+#contato p {
+    margin-bottom: 1.5rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+    font-size: 0.9rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+
+    .profile-img {
+        width: 120px;
+        height: 120px;
+    }
+
+    h2 {
+        font-size: 1.8rem;
+    }
+}
